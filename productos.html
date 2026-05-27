@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | Óptica Alta Visión</title>
+    <meta name="description" content="Catálogo de productos de Óptica Alta Visión.">
+    <link rel="icon" href="images/icono.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-top: 2rem;
+        }
+        
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .page-header h1::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 2px;
+            background: var(--gold);
+            bottom: -10px;
+            left: 25%;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+            border-color: rgba(212, 175, 55, 0.5);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .product-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .product-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-info p {
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Logo Alta Visión">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html" class="gold-text">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="mision.html">Valores</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <section>
+        <div class="page-header" style="margin-top: 5%;">
+            <h1>Nuestros Productos</h1>
+            <p style="margin-top:20px; color:#ccc;">Descubre la colección de armazones ejecutivos diseñados para impresionar.</p>
+        </div>
+
+        <div class="gallery">
+            <!-- Producto 1 -->
+            <div class="product-card">
+                <img src="images/product_gold_1778883877602.png" alt="Armazón Dorado Lux" class="product-img">
+                <div class="product-info">
+                    <h3>Armazón Dorado Lux</h3>
+                    <p>Diseño premium con bisagras reforzadas en oro rosado de 14k. Ideal para ambientes corporativos.</p>
+                    <a href="contacto.html" class="btn">Solicitar Info</a>
+                </div>
+            </div>
+            
+            <!-- Producto 2 -->
+            <div class="product-card">
+                <img src="images/product_black_1778883783100.png" alt="Armazón Ejecutivo Ónyx" class="product-img">
+                <div class="product-info">
+                    <h3>Ejecutivo Ónyx</h3>
+                    <p>Fuerte y sutil, armazón negro mate con toques sutiles de dorado en terminales y puente.</p>
+                    <a href="contacto.html" class="btn">Solicitar Info</a>
+                </div>
+            </div>
+            
+            <!-- Producto 3 (Reusing Gold image as placeholder for demonstration) -->
+            <div class="product-card">
+                <img src="images/hero_banner_1778883747061.png" alt="Armazón Prestige" class="product-img">
+                <div class="product-info">
+                    <h3>Colección Prestige</h3>
+                    <p>Delicado marco brillante para una apariencia sofisticada durante tus conferencias.</p>
+                    <a href="contacto.html" class="btn">Solicitar Info</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Catálogo Extendido de 19 Lentes -->
+        <div class="page-header fade-in-section" style="margin-top: 100px;">
+            <h2 class="gold-text" style="font-size: 2.5rem;">Catálogo Extendido</h2>
+            <p style="margin-top:10px; color:#ccc;">Explora todas nuestras opciones y encuentra tu par ideal.</p>
+        </div>
+
+        <div class="extended-gallery">
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(1).jpg" alt="Lente 1" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(2).jpg" alt="Lente 2" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(3).jpg" alt="Lente 3" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(4).jpg" alt="Lente 4" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(5).jpg" alt="Lente 5" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(6).jpg" alt="Lente 6" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(7).jpg" alt="Lente 7" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(8).jpg" alt="Lente 8" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(9).jpg" alt="Lente 9" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(10).jpg" alt="Lente 10" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(11).jpg" alt="Lente 11" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(12).jpg" alt="Lente 12" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(13).jpg" alt="Lente 13" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(14).jpg" alt="Lente 14" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(15).jpg" alt="Lente 15" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(16).jpg" alt="Lente 16" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(17).jpg" alt="Lente 17" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(18).jpg" alt="Lente 18" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Lente%20(19).jpg" alt="Lente 19" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Export - 1.jpg" alt="General 1" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Export - 2.jpg" alt="General 2" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Export - 3.jpg" alt="General 3" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Export - 4.jpg" alt="General 4" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Export - 5.jpg" alt="General 5" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Export - 6.jpg" alt="General 6" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Export - 7.jpg" alt="General 7" loading="lazy"></div>
+            <div class="extended-gallery-item fade-in-section"><img src="images/lentes/Export - 8.jpg" alt="General 8" loading="lazy"></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Óptica Alta Visión. Elegancia a tu medida.</p>
+        <p style="margin-top: 10px; font-size: 0.9rem;">
+            <a href="https://maps.app.goo.gl/A7CACjtEmAUNwS7x9" target="_blank" style="color: var(--gold); text-decoration: underline;">
+                <i class="fas fa-map-marker-alt"></i> Ver Ubicación en Google Maps
+            </a>
+        </p>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/altavisionags" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/altavisionags/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://api.whatsapp.com/send?phone=5214496583026&text=Hola!%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <!-- Script para animaciones de Scroll -->
+    <script src="script.js"></script>
+</body>
+</html>

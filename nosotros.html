@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nosotros | Óptica Alta Visión</title>
+    <meta name="description" content="Conoce la historia detrás de Óptica Alta Visión.">
+    <link rel="icon" href="images/icono.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .page-header {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-top: 2rem;
+        }
+        
+        .page-header h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .page-header h1::after {
+            content: '';
+            position: absolute;
+            width: 50%;
+            height: 2px;
+            background: var(--gold);
+            bottom: -10px;
+            left: 25%;
+        }
+
+        .about-content {
+            display: flex;
+            gap: 4rem;
+            align-items: center;
+            margin-top: 4rem;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h2 {
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1rem;
+            color: #ddd;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-image {
+            flex: 1;
+            border: 2px solid var(--gold);
+            border-radius: 8px;
+            padding: 1rem;
+            position: relative;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 4px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+        }
+
+        @media (max-width: 768px) {
+            .about-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Logo Alta Visión">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html" class="gold-text">Nosotros</a></li>
+                <li><a href="mision.html">Valores</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <section>
+        <div class="page-header" style="margin-top: 5%;">
+            <h1>Sobre Nosotros</h1>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Excelencia Visual y Estética</h2>
+                <p>En <strong>Óptica Alta Visión</strong>, entendemos que unos lentes no son solo una herramienta de corrección visual, son una extensión de tu personalidad y profesionalismo.</p>
+                <p>Contamos con más de 10 años de experiencia brindando la mejor calidad y servicio a ejecutivos y profesionales de alto nivel, combinando salud visual con estilo impecable. Nuestra colección exclusiva fusiona lo mejor del diseño en acabados oscuros y destellos dorados para asegurar tu confort y distinción.</p>
+                <p>Ven y descubre por qué la claridad nunca se vio tan bien.</p>
+            </div>
+            <div class="about-image">
+                <img src="images/fachada_optica.jpg" alt="Fachada de Óptica Alta Visión">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Óptica Alta Visión. Elegancia a tu medida.</p>
+        <p style="margin-top: 10px; font-size: 0.9rem;">
+            <a href="https://maps.app.goo.gl/A7CACjtEmAUNwS7x9" target="_blank" style="color: var(--gold); text-decoration: underline;">
+                <i class="fas fa-map-marker-alt"></i> Ver Ubicación en Google Maps
+            </a>
+        </p>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/altavisionags" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/altavisionags/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://api.whatsapp.com/send?phone=5214496583026&text=Hola!%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+    <!-- Script para animaciones de Scroll y menú móvil -->
+    <script src="script.js"></script>
+</body>
+</html>

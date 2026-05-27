@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Óptica Alta Visión | Inicio</title>
+    <meta name="description" content="Óptica Alta Visión - Encuentra la mayor claridad con nuestras monturas exclusivas y servicio premium.">
+    <link rel="icon" href="images/icono.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Estilos específicos de Inicio */
+        .promo-banner {
+            width: 100%;
+            height: auto;
+            max-height: 80vh;
+            object-fit: cover;
+            display: block;
+            margin-top: clamp(85px, 12vw, 146px); /* Margen fluido acoplado al alto dinámico de la cabecera */
+        }
+
+        .hero {
+            padding: 80px 5%;
+            background: linear-gradient(rgba(10, 10, 10, 0.9), rgba(0, 0, 0, 0.95)), url('images/hero_banner_1778883747061.png') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 50vh;
+        }
+        
+        .hero-content h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            color: #ddd;
+        }
+
+        .hero-socials {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            margin-top: 2rem;
+        }
+
+        .hero-socials a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(212, 175, 55, 0.1);
+            border: 1px solid var(--gold);
+            font-size: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .hero-socials a:hover {
+            background: var(--gold);
+            color: var(--bg-color);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Carrusel estilo Devlyn */
+        .carousel-section {
+            padding: 80px 5%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .carousel-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .carousel-title h2 {
+            font-size: 2.5rem;
+        }
+        .carousel {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            gap: 20px;
+            padding-bottom: 20px;
+            -webkit-overflow-scrolling: touch;
+        }
+        .carousel::-webkit-scrollbar {
+            height: 8px;
+        }
+        .carousel::-webkit-scrollbar-track {
+            background: rgba(255,255,255,0.05);
+            border-radius: 4px;
+        }
+        .carousel::-webkit-scrollbar-thumb {
+            background: var(--gold);
+            border-radius: 4px;
+        }
+        .carousel-item {
+            scroll-snap-align: start;
+            flex: 0 0 320px;
+            background: var(--card-bg);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+        .carousel-item:hover {
+            transform: translateY(-5px);
+            border-color: rgba(212, 175, 55, 0.5);
+        }
+        .carousel-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.1);
+        }
+        .carousel-caption {
+            padding: 20px;
+            text-align: center;
+        }
+        .carousel-caption h3 {
+            font-size: 1.3rem;
+            margin-bottom: 8px;
+            color: var(--gold);
+        }
+        .carousel-caption p {
+            font-size: 0.95rem;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="images/logo.jpg" alt="Logo Alta Visión">
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="gold-text">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="mision.html">Valores</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú de navegación">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Banner full-width Perro -->
+    <img src="images/banner_perro.jpg" alt="Actitud y Estilo" class="promo-banner fade-in-section is-visible">
+
+    <!-- Sección Heróica Original con animación scroll -->
+    <section class="hero fade-in-section">
+        <div class="hero-content">
+            <h1>Tu Visión, Tu Estilo</h1>
+            <p>Descubre la elegancia y la claridad que mereces con nuestra colección exclusiva de armazones ejecutivos en Óptica Alta Visión.</p>
+            <a href="productos.html" class="btn btn-filled">Ver Colección</a>
+            
+            <div class="hero-socials">
+                <a href="https://www.facebook.com/altavisionags" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/altavisionags/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://api.whatsapp.com/send?phone=5214496583026&text=Hola!%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NUEVO: Promoción Meta Ray-Ban -->
+    <section class="fade-in-section" style="background: #111; border-top: 2px solid var(--gold); border-bottom: 2px solid var(--gold); padding: 80px 5%; text-align: center; position: relative; overflow: hidden;">
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at center, rgba(212,175,55,0.1) 0%, transparent 70%);"></div>
+        <div style="position: relative; z-index: 1; max-width: 1000px; margin: 0 auto;">
+            <div style="font-size: 3rem; color: var(--gold); margin-bottom: 1rem;"><i class="fas fa-glasses"></i></div>
+            <h2 class="gold-text" style="font-size: 3rem; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 2px;">Nuevos Meta Ray-Ban</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2.5rem; color: #ddd; line-height: 1.8;">La tecnología del futuro se viste del clásico que jamás pasa de moda. Captura momentos, escucha tu música favorita y comparte tu visión del mundo con un solo toque y con una nitidez incomparable.</p>
+            <div style="display: inline-block; padding: 20px 40px; border: 2px dashed var(--gold); border-radius: 12px; background: rgba(0,0,0,0.6); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
+                <p style="font-size: 1.6rem; font-weight: bold; margin: 0; text-transform: uppercase;" class="gold-text">
+                    <i class="fas fa-credit-card" style="margin-right: 10px;"></i>
+                    ¡Llévatelos ahora a 12 Meses sin Intereses!
+                </p>
+                <p style="color: #aaa; margin-top: 5px; font-size: 0.9rem;">💳 Tarjetas participantes aplican restricciones.</p>
+            </div>
+            
+            <div style="margin-top: 3rem; text-align: center;">
+                <img src="images/meta_rayban.jpg" alt="Promoción Meta Ray-Ban" style="width: 100%; border-radius: 15px; border: 2px solid var(--gold); box-shadow: 0 15px 40px rgba(212, 175, 55, 0.2);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Carrusel tipo Devlyn -->
+    <div class="carousel-section fade-in-section">
+        <div class="carousel-title">
+            <h2 class="gold-text">Colecciones Destacadas</h2>
+            <p style="color:#aaa; margin-top:10px;">Desliza horizontalmente para ver nuestros mejores armazones</p>
+        </div>
+        <div class="carousel">
+            <div class="carousel-item">
+                <img src="images/product_gold_1778883877602.png" alt="Armazón Dorado">
+                <div class="carousel-caption">
+                    <h3>Edición Dorada</h3>
+                    <p>Diseño corporativo premium con destellos en oro de 14k</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/product_black_1778883783100.png" alt="Ejecutivo Ónyx">
+                <div class="carousel-caption">
+                    <h3>Ejecutivo Ónyx</h3>
+                    <p>Profesionalismo en tonos oscuros con bordes definidos</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/hero_banner_1778883747061.png" alt="Colección Clásica">
+                <div class="carousel-caption">
+                    <h3>Colección Clásica</h3>
+                    <p>La combinación perfecta entre tradición y elegancia moderna</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="images/banner_perro.jpg" alt="Visión con Actitud">
+                <div class="carousel-caption">
+                    <h3>Edición Actitud</h3>
+                    <p>Lentes de alto impacto para quienes marcan tendencia</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NUEVO: Liga Anti-Miopía -->
+    <section class="liga-section fade-in-section" id="liga-anti-miopia">
+        <div class="liga-header">
+            <h2 class="gold-text">La Liga Anti-Miopía</h2>
+            <p>Conoce al equipo imparable que protege tu salud visual en el mundo digital. ¡Ellos son nuestros héroes!</p>
+        </div>
+        
+        <div class="liga-container">
+            <!-- Galería -->
+            <div class="liga-gallery">
+                <div class="liga-card"><img src="images/liga/media__1778887148353.jpg" alt="Logo Liga Anti-Miopía" style="object-fit: contain; background: #050505;"></div>
+                <div class="liga-card"><img src="images/liga/media__1778887148204.jpg" alt="Doctora Retina"></div>
+                <div class="liga-card"><img src="images/liga/media__1778887148271.jpg" alt="Cronos Pixel"></div>
+                <div class="liga-card"><img src="images/liga/media__1778887148303.jpg" alt="Enfokia"></div>
+                <div class="liga-card"><img src="images/liga/media__1778887148327.jpg" alt="Capitán Visión"></div>
+            </div>
+         
+            
+            
+            <!-- Video 16:9 Placeholder -->
+            <div class="liga-video-wrapper">
+                <h3 class="gold-text" style="font-size: 1.8rem; margin-bottom: 20px;">Conoce su Historia</h3>
+                <div class="video-container">
+                    <iframe src="about:blank" title="Video Liga Anti-Miopía" allowfullscreen></iframe>
+                    <div class="video-placeholder">
+                        <i class="fas fa-play-circle" style="font-size: 4rem; color: var(--gold); opacity: 0.8;"></i>
+                        <p style="margin-top: 15px; font-weight: bold; font-family: var(--font-heading); font-size: 1.2rem;">ESPACIO PARA VIDEO</p>
+                        <p style="font-size: 0.9rem;">(Relación de Aspecto 16:9)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+     <!-- NUEVO: Liga Anti-Miopía -->
+    <section class="liga-section fade-in-section" id="liga-anti-miopia">
+        <div class="liga-header">
+            <h2 class="gold-text">Ven a conocernos</h2>
+            <p>Estámos a tan solo dos minutos de el centro comercial Villasunción, por lo que con total confianza y seguridad puedes venir a conocer nuestros productos y servicios de calidad y con enfoque innnovador</p>
+        </div>
+        
+        <div class="liga-container">
+            <!-- Galería -->
+            <div class="liga-gallery">
+                <div class="liga-card"><img src="images/carrusel index/Fachada_1.jpg" alt="Fachada 1" style="object-fit: contain; background: #050505;"></div>
+                <div class="liga-card"><img src="images/carrusel index/Fachada_4.jpg" alt="Fachada 2"></div>
+                <div class="liga-card"><img src="images/carrusel index/Fachada_8.jpg" alt="Fachada 3"></div>
+
+            </div>
+
+
+
+
+    
+
+    <footer>
+        <p>&copy; 2026 Óptica Alta Visión. Elegancia a tu medida.</p>
+        <p style="margin-top: 10px; font-size: 0.9rem;">
+            <a href="https://maps.app.goo.gl/A7CACjtEmAUNwS7x9" target="_blank" style="color: var(--gold); text-decoration: underline;">
+                <i class="fas fa-map-marker-alt" style="margin-right: 5px;"></i> Ver Ubicación en Google Maps
+            </a>
+        </p>
+        <div class="footer-socials">
+            <a href="https://www.facebook.com/altavisionags" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/altavisionags/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="https://api.whatsapp.com/send?phone=5214496583026&text=Hola!%20me%20gustar%C3%ADa%20pedir%20informaci%C3%B3n." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </footer>
+
+    <!-- Script para animaciones de Scroll -->
+    <script src="script.js"></script>
+</body>
+</html>
